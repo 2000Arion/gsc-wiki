@@ -4,7 +4,7 @@ description: >-
   Hier wird erklärt, wie du dein Passwort im Panel zurücksetzen kannst, falls du
   es vergessen hast und dich nicht mehr anmelden kannst.
 published: true
-date: '2026-12-27T11:03:36.931Z'
+date: '2026-12-27T11:09:09.848Z'
 tags:
   - account
   - security
@@ -73,3 +73,4 @@ Der Link zum Zurücksetzen des Passworts wurde entweder schon verwendet oder ist
 **Lösung:**
 - Stelle sicher, dass niemand anderes Zugriff auf dein E-Mail-Konto hat und das Passwort möglicherweise schon vor dir zurückgesetzt hat.
 - Wiederhole die Passwort-Zurücksetzung und setze das Passwort schnellstmöglich nach Erhalt der E-Mail zurück.
+
