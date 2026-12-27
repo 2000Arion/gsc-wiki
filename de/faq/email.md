@@ -15,7 +15,7 @@ dateCreated: '2025-07-31T22:07:40.373Z'
 
 Wenn du Schwierigkeiten beim Empfang von automatisierten E-Mails vom Panel hast, kann das verschiedene Gründe haben. In diesem Hilfeartikel erklären wir **Schritt für Schritt**, wie du diese Probleme findest und behebst.
 
-> *Dieser Artikel fokussiert sich auf Probleme mit den automatisierten E-Mails vom Gameservercloud-Panel (z. B. für Passwortzurücksetzungen oder Benachrichtigungen).*
+> *Dieser Artikel fokussiert sich auf Probleme mit den automatisierten E-Mails vom Gameservercloud-Panel (z. B. für Passwortzurücksetzungen oder Benachrichtigungen).*
 >
 > **Sind es in deinem Fall E-Mails vom Support, die nicht ankommen?** [Klicke hier, um genauere Anweisungen zu erhalten.](/faq/support-email-troubleshooting "Klicke hier, um den dazugehörigen Artikel im arion2000.xyz Support-Center unter arion2000.tawk.help zu öffnen")
 {.is-info}
