@@ -2,7 +2,7 @@
 title: Was tun, wenn Support-E-Mails nicht in meinem E-Mail-Programm ankommen?
 description: ''
 published: false
-date: '2026-12-27T11:41:48.776Z'
+date: '2026-12-27T11:43:36.167Z'
 tags:
   - support
   - troubleshooting
@@ -71,7 +71,7 @@ Wenn du festgestellt hast, dass unsere E-Mails im Spam-Ordner landen oder blocki
 
 ---
 
-> [!NOTE]
+> [!NOTE] Weitere E-Mail-Adressen vom Support
 > Gelegentlich könntest du Support-E-Mails auch von den Absenderadressen gsc-support@arion2000.xyz, tickets@arion2000.xyz oder support@m.arion2000.xyz erhalten. Stelle ggf. sicher, auch diese hinzuzufügen.
 > 
 > *[ggf.]: gegebenenfalls
