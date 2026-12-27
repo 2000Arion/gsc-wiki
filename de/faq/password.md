@@ -4,7 +4,7 @@ description: >-
   Hier wird erklärt, wie du dein Passwort im Panel zurücksetzen kannst, falls du
   es vergessen hast und dich nicht mehr anmelden kannst.
 published: true
-date: '2026-12-27T11:09:09.848Z'
+date: '2026-12-27T11:10:08.182Z'
 tags:
   - account
   - security
@@ -17,7 +17,7 @@ dateCreated: '2025-02-02T15:05:59.798Z'
 
 # 📧 Schritt 1: Passwort-Wiederherstellungsseite aufrufen
 
-1. Öffne die URL des Panels: [https://panel.arion2000.xyz](https://panel.arion2000.xyz/auth/password "Klicke hier, um die Passwort-Wiederherstellungsseite aufzurufen")  
+1. Öffne die URL des Panels: [https://panel.arion2000.xyz](https://panel.arion2000.xyz/auth/password "Klicke hier, um die Passwort-Wiederherstellungsseite aufzurufen...")  
 2. Klicke auf **Forgot Password?** unter dem Login-Formular.
 3. Gib die E-Mail-Adresse ein, mit der du dich im Panel registriert hast.
 4. Klicke auf **Send Email**.
@@ -73,4 +73,3 @@ Der Link zum Zurücksetzen des Passworts wurde entweder schon verwendet oder ist
 **Lösung:**
 - Stelle sicher, dass niemand anderes Zugriff auf dein E-Mail-Konto hat und das Passwort möglicherweise schon vor dir zurückgesetzt hat.
 - Wiederhole die Passwort-Zurücksetzung und setze das Passwort schnellstmöglich nach Erhalt der E-Mail zurück.
-
